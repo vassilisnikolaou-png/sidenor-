@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>SIDENOR | Steel in Motion</title>
+<meta name="theme-color" content="#08151a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SIDENOR">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="attract">
+
+<header>
+  <img class="logo" id="logo" src="media/logo-white.png" alt="SIDENOR">
+  <button class="hbtn back" id="backBtn" hidden></button>
+  <div class="crumb" id="crumb"></div>
+  <div class="lang" id="lang"><button data-l="el">ΕΛ</button><button data-l="en">EN</button></div>
+  <button class="hbtn" id="homeBtn"></button>
+  <button class="hbtn" id="qrBtn" aria-label="QR"></button>
+  <button class="hbtn" id="modeBtn" aria-label="Light / Dark"></button>
+  <button class="hbtn" id="fsBtn" aria-label="Fullscreen"></button>
+</header>
+
+<section id="intro" class="screen">
+  <div class="stage3d" id="introStage"></div>
+  <div class="iveil"></div>
+  <div class="itext" id="itext"><div class="ibig" id="ibig"></div><div class="ismall" id="ismall"></div></div>
+  <div class="ilogo" id="ilogo"><img src="media/logo-white.png" alt="SIDENOR"><div id="itag"></div></div>
+  <div class="ibar"><i id="ibar"></i></div><div class="iskip" id="iskip"></div><div class="iblack" id="iblack"></div>
+</section>
+
+<section id="attract" class="screen">
+  <div class="stage3d" id="attractStage"></div>
+  <div class="veil"></div>
+  <div class="stripe"></div>
+  <div class="copy">
+    <img src="media/logo-white.png" alt="SIDENOR">
+    <div class="kicker" data-t="kicker"></div>
+    <h1 data-t="title"></h1>
+    <p class="sub" data-t="subtitle"></p>
+    <div class="now"><small id="attractInd"></small><strong id="attractName"></strong></div>
+  </div>
+  <div class="lang langA" id="langA"><button data-l="el">ΕΛ</button><button data-l="en">EN</button></div>
+  <button class="replay" id="replay"></button>
+  <button class="qrA" id="qrA"><span class="qrimg" id="qrAimg"></span><span class="qrtx"><b id="qrAt"></b><small id="qrAs"></small></span></button>
+  <button class="touch" id="touch"><i></i><span data-t="touch"></span></button>
+</section>
+
+<section id="home" class="screen">
+  <div class="wrap">
+    <div class="kicker" data-t="kicker"></div>
+    <div class="homeTop"><h2 data-t="homeTitle"></h2><button class="tourBtn" id="tourBtn"></button></div>
+    <p class="lead" data-t="homeLead"></p>
+    <button class="abBanner" id="abBanner"><div class="ab-stats" id="abStats"></div><div class="db-copy"><div class="kicker" id="abKick"></div><strong id="abTitle"></strong><span id="abLead"></span><em id="abGo"></em></div></button>
+    <div class="menu" id="menu"></div>
+    <button class="defBanner" id="defBanner"><div class="db-imgs" id="dbImgs"></div><div class="db-copy"><div class="kicker" id="dbKick"></div><strong id="dbTitle"></strong><span id="dbLead"></span><em id="dbGo"></em></div></button>
+    <button class="stBanner" id="stBanner"><div class="sb-badges"><img src="media/badge_sq.png" alt="SQ"><img src="media/badge_sp.png" alt="SP"></div><div class="db-copy"><div class="kicker" id="sbKick"></div><strong id="sbTitle"></strong><span id="sbLead"></span><em id="sbGo"></em></div><div class="sb-imgs" id="sbImgs"></div></button>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+    <div class="foot" data-t="disclaimer"></div>
+  </div>
+</section>
+
+<section id="defence" class="screen">
+  <div class="dhero"><div class="dh-imgs" id="dhImgs"></div><div class="dh-copy"><img src="media/logo-white.png" alt="SIDENOR"><div class="kicker" id="dhKick"></div><h2 id="dhTag"></h2><div class="dh-co" id="dhCo"></div></div></div>
+  <nav class="dtabs" id="dtabs"></nav>
+  <div class="dbody" id="dbody"></div>
+</section>
+
+<section id="stomana" class="screen">
+  <div class="shero"><div class="sh-copy"><img src="media/logo_stomana.png" alt="STOMANA INDUSTRY" class="stlogo"><div class="kicker" id="shKick"></div><h2 id="shTitle"></h2><p id="shLead"></p></div><div class="sh-badges"><img src="media/badge_sq.png" alt="SQ"><img src="media/badge_sp.png" alt="SP"></div></div>
+  <nav class="dtabs stabs" id="stabs"></nav>
+  <div class="dbody" id="sbody"></div>
+</section>
+
+<section id="about" class="screen">
+  <div class="ahero"><div><img src="media/logo-white.png" alt="SIDENOR" class="alogo"><h2 id="ahTag"></h2><p id="ahLead"></p></div></div>
+  <nav class="dtabs atabs" id="atabs"></nav>
+  <div class="dbody" id="abody"></div>
+</section>
+
+<section id="hub" class="screen">
+  <div class="hhero" id="hhero"><div class="hh-copy"><div class="kicker" id="hhKick"></div><h2 id="hhTitle"></h2><div class="hh-tag" id="hhTag"></div><p id="hhLead"></p></div></div>
+  <nav class="dtabs htabs" id="htabs"></nav>
+  <div class="dbody" id="hbody"></div>
+</section>
+
+<section id="product" class="screen">
+  <div class="pv-main">
+    <div class="viewer" id="viewer">
+      <div class="badge"><i></i><span id="badge"></span></div>
+      <div class="hint" id="hint" data-t="hint"></div>
+      <button class="pnav prev" id="prevP"></button>
+      <button class="pnav next" id="nextP"></button>
+      <div class="tools" id="tools"></div>
+    </div>
+    <div class="rail" id="rail"><button class="play" id="play"></button></div>
+  </div>
+  <aside class="pv-side">
+    <div class="kicker" id="pInd"></div>
+    <h2 id="pName"></h2>
+    <p class="intro" id="pIntro"></p>
+    <hr>
+    <div class="sn" id="sNum"></div>
+    <h3 id="sTitle"></h3>
+    <p class="desc" id="sDesc"></p>
+    <div class="legend"><i></i><span data-t="focus"></span></div>
+    <hr>
+    <div class="ptitle" data-t="photos"></div>
+    <div class="thumbs" id="thumbs"></div>
+    <button class="film" id="film" hidden></button>
+    <div class="disc" data-t="disclaimer"></div>
+  </aside>
+</section>
+
+<div class="overlay" id="lightbox"><img id="lbImg" alt=""><button class="lb l" id="lbPrev"></button><button class="lb r" id="lbNext"></button><button class="x" id="lbClose"></button><div class="cap" id="lbCap"></div></div>
+<div class="overlay" id="cinema"><div class="vwrap"><video id="vid" controls playsinline></video><div class="vcap"><b id="vTitle"></b><span id="vDesc"></span></div></div><button class="x" id="vidClose"></button></div>
+<div class="overlay" id="admin"><div class="box">
+  <h4>SIDENOR showroom · V13</h4>
+  <div class="ptitle">3D quality</div>
+  <div class="row" id="qRow"><button data-q="auto">Auto</button><button data-q="high">High</button><button data-q="lite">Lite (Surface)</button><button data-q="ultra">Ultra (PC)</button></div>
+  <div class="row"><button id="aReload">Reload</button><button id="aFs">Fullscreen</button><button id="aClose">Close</button></div>
+  <div class="ptitle">QR link (showroom web address)</div>
+  <div class="row"><input id="aQr" placeholder="https://....github.io/sidenor/" style="flex:1;min-width:260px;padding:10px 12px;border-radius:10px;border:1px solid #456;background:#0b1a20;color:#fff"><button id="aQrSave">Save</button></div>
+  <p id="aInfo"></p>
+</div></div>
+<div class="overlay" id="qrO"><div class="qrbox"><button class="qrx" id="qrX">✕</button><h3 id="qrOt"></h3><p id="qrOs"></p><div class="qrgrid" id="qrGrid"></div></div></div>
+<div class="toast" id="toast"></div>
+<div class="tourHud" id="tourHud" hidden><span id="tourTxt"></span><button id="tourPause"></button><button id="tourStop">✕</button></div>
+
+<script src="data.js"></script>
+<script src="data_defence.js"></script>
+<script src="data_stomana.js"></script>
+<script src="data_about.js"></script>
+<script src="data_v11.js"></script>
+<script src="data_v12.js"></script>
+<script src="data_official.js"></script>
+<script src="data_v13.js"></script>
+<script src="qr.js"></script>
+<script src="web.js"></script>
+<script src="models.js"></script>
+<script src="steelstage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
